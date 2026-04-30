@@ -7,7 +7,7 @@ import Button from "../components/ui/Button";
 const schema = z.object({
     nama: z.string().min(1, "Nama harus diisi"),
     alamat: z.string().min(1, "Alamat harus diisi"),
-    email: z.string().email("Format email tidak valid"),
+    email: z.string().email("Email tidak valid"),
     bio: z.string().min(1, "Bio harus diisi"),
 });
 
@@ -30,14 +30,14 @@ export default function RegisterEvent(){
                 <FormInput
                 text="Nama"
                 tipe="text"
-                name="Nama"
+                name="nama"
                 register={register}
                 error={errors.nama?.message}
                 />      
                 <FormInput
                 text="Alamat"
                 tipe="text"
-                name="Alamat"
+                name="alamat"
                 register={register}
                 error={errors.alamat?.message}
                 />
@@ -45,7 +45,7 @@ export default function RegisterEvent(){
                 <FormInput
                 text="Email"
                 tipe="text"
-                name="Email"
+                name="email"
                 register={register}
                 error={errors.email?.message}
                 />  
@@ -53,7 +53,7 @@ export default function RegisterEvent(){
                 <FormInput
                 text="Bio"
                 tipe="text"
-                name="Bio"
+                name="bio"
                 register={register}
                 error={errors.bio?.message}
                 />
